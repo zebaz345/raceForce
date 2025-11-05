@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RaceForce - Gestor de Carreras y Vehículos</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <h1>RaceForce</h1>
+    <p> HOLA PILOTO !! FECHA DEL SISTEMA :<span id="fecha"></span></p>
+  </header>
+
+  <main>
+  
+    <section class="panel">
+      <h2>Registrar nueva carrera</h2>
+      <div class="input-group">
+        <input type="text" id="nombreCircuito" placeholder="Nombre del circuito">
+        <input type="date" id="fechaCarrera">
+        <button onclick="registrarCarrera()">Registrar carrera <i class="fa-solid fa-flag-checkered"></i></button>
+      </div>
+    </section>
+
+    
+    <section class="panel">
+      <h2>Registrar nuevo vehículo</h2>
+      <div class="input-group">
+        <input type="text" id="modeloVehiculo" placeholder="Modelo del vehículo">
+        <input type="text" id="numeroVehiculo" placeholder="Número del vehículo">
+        <button onclick="registrarVehiculo()">Registrar vehículo <i class="fa-solid fa-car"></i></button>
+      </div>
+    </section>
+
+    
+    <section>
+      <h2>Listado de carreras programadas</h2>
+      <div id="listaCarreras"></div>
+    </section>
+
+    
+    <section>
+      <h2>Listado de vehículos de competencia</h2>
+      <div id="listaVehiculos"></div>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
+
